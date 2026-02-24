@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: customers
+    description: "Aggregated customer metrics model"
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique

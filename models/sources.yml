@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: hevo_raw
+    database: HEVO_DB
+    schema: RAW_PUBLIC
+    tables:
+      - name: RAW_CUSTOMERS
+      - name: RAW_ORDERS
+      - name: RAW_PAYMENTS
